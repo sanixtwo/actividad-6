@@ -1,0 +1,15 @@
+RESULTADO DE LA PRUEBA DE LA API — PREGUNTA 7
+
+1. ESTADO DE LA RESPUESTA:
+El servidor devolvió un código de estado "200 OK". Esto indica que la petición HTTP de tipo POST realizada a la ruta '/registro' fue recibida, procesada y respondida de forma exitosa por el backend en Node.js.
+
+2. CUERPO DE LA RESPUESTA (JSON DEVOLVIDO):
+El servidor respondió con un objeto estructurado en formato JSON que contiene los siguientes datos:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+3. EXPLICACIÓN:
+El servidor ha procesado correctamente los datos enviados en el Body (nombre y mensaje). Como confirmación, el backend genera una propiedad adicional llamada "estado" con el valor "Datos recibidos", demostrando que la comunicación entre el cliente (Postman) y el servidor en Codespaces funciona de manera óptima y sin bloqueos de seguridad.

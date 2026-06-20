@@ -1,0 +1,4 @@
+{
+  "tipo": "Gestión de residuos y basura",
+  "descripcion": "Acumulación de bolsas de basura en la esquina principal debido a que el camión recolector no pasó en el horario habitual, lo que está generando malos olores y afectando la salud de los vecinos."
+}
